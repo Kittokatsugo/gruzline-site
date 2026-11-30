@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  @font-face { font-family:'Manrope'; src:local('Manrope'); }
+  body {
+    width:1280px; height:720px; overflow:hidden;
+    font-family:'Manrope', 'Segoe UI', system-ui, sans-serif;
+    background:#0b0e13; color:#fff; position:relative;
+  }
+  .glow1 { position:absolute; width:700px; height:700px; border-radius:50%; right:-180px; top:-260px;
+    background:radial-gradient(circle, rgba(255,90,0,.45) 0%, transparent 62%); }
+  .glow2 { position:absolute; width:520px; height:520px; border-radius:50%; left:-200px; bottom:-240px;
+    background:radial-gradient(circle, rgba(255,90,0,.22) 0%, transparent 65%); }
+  .wrap { position:relative; z-index:2; padding:64px 70px; height:100%; display:flex; flex-direction:column; }
+  .top { display:flex; align-items:center; gap:14px; }
+  .mark { width:52px; height:52px; border-radius:14px; background:#ff5a00; display:grid; place-items:center;
+    font-weight:800; font-size:28px; box-shadow:0 10px 30px rgba(255,90,0,.5); }
+  .brand { font-size:24px; font-weight:800; letter-spacing:-.01em; }
+  .brand strong { color:#ff5a00; }
+  .kicker { display:inline-block; margin-top:34px; padding:9px 20px; border-radius:100px;
+    background:#ff5a00; font-size:16px; font-weight:800; letter-spacing:.02em; width:fit-content; }
+  h1 { margin-top:20px; font-size:70px; line-height:1.02; font-weight:800; letter-spacing:-.03em; max-width:760px; }
+  h1 span { color:#ff5a00; }
+  .sub { margin-top:20px; font-size:24px; color:rgba(255,255,255,.85); max-width:640px; line-height:1.42; }
+  .tags { margin-top:auto; display:flex; gap:12px; flex-wrap:wrap; max-width:660px; }
+  .tag { padding:13px 22px; border-radius:12px; background:rgba(255,255,255,.08);
+    border:1.5px solid rgba(255,255,255,.16); font-size:17px; font-weight:700; white-space:nowrap; }
+  .tag b { color:#ff5a00; }
+  .shot { position:absolute; right:-200px; bottom:-150px; width:520px; border-radius:18px; overflow:hidden;
+    box-shadow:0 40px 90px rgba(0,0,0,.6); border:1px solid rgba(255,255,255,.14);
+    transform:rotate(-4deg); z-index:3; }
+  .shot img { width:100%; display:block; }
+  .price { position:absolute; right:70px; top:56px; z-index:4; text-align:right; }
+  .price .from { font-size:15px; color:rgba(255,255,255,.6); font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+  .price .num { font-size:52px; font-weight:800; line-height:1; color:#ff5a00; }
+  .price .num small { font-size:24px; }
+</style>
+</head>
+<body>
+  <div class="glow1"></div><div class="glow2"></div>
+
+  <div class="price">
+    <div class="from">от</div>
+    <div class="num">5 000 <small>₽</small></div>
+  </div>
+
+  <div class="wrap">
+    <div class="top">
+      <div class="mark">Г</div>
+      <div class="brand">Груз<strong>Лайн</strong> · демо-работа</div>
+    </div>
+
+    <div class="kicker">САЙТ-ВИЗИТКА ПОД КЛЮЧ</div>
+
+    <h1>Сделаю сайт-визитку<br>для вашего бизнеса<br><span>за 2 дня</span></h1>
+
+    <p class="sub">Современный дизайн, адаптив под телефон, форма заявки.<br>Чистый код — сайт ваш навсегда, без подписок.</p>
+
+    <div class="tags">
+      <div class="tag">Адаптив <b>100%</b></div>
+      <div class="tag">Загрузка <b>&lt;1с</b></div>
+      <div class="tag">Правки <b>включены</b></div>
+      <div class="tag">Исходники <b>передаю</b></div>
+    </div>
+  </div>
+
+  <div class="shot"><img src="cover-desktop.png" alt=""></div>
+</body>
+</html>
