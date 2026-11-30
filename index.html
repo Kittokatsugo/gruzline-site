@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ГрузЛайн — грузоперевозки по России</title>
+  <meta name="description" content="Грузоперевозки по России и СНГ. Квартирные, офисные переезды, перевозка негабаритных грузов. Быстро, надёжно, с документами.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__mark">Г</span>
+        <span class="logo__text">Груз<strong>Лайн</strong></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#why">Почему мы</a>
+        <a href="#how">Как работаем</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="tel:+78005553535" class="header__phone">8 (800) 555-35-35</a>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="badge">Грузоперевозки по России и СНГ</span>
+        <h1>Доставим ваш груз <span class="accent">быстро и безопасно</span></h1>
+        <p class="hero__lead">Квартирные и офисные переезды, перевозка стройматериалов, мебели и негабаритных грузов. Свои машины, опытные водители, полный пакет документов.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">Рассчитать стоимость</a>
+          <a href="tel:+78005553535" class="btn btn--ghost">Позвонить</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>10+</strong><span>лет на рынке</span></li>
+          <li><strong>8 000+</strong><span>выполненных заказов</span></li>
+          <li><strong>24/7</strong><span>приём заявок</span></li>
+        </ul>
+      </div>
+      <div class="hero__card">
+        <h2>Рассчитаем за 15 минут</h2>
+        <p>Оставьте заявку — перезвоним и назовём точную цену.</p>
+        <form class="form" id="leadForm" novalidate>
+          <input type="text" name="name" placeholder="Ваше имя" required>
+          <input type="tel" name="phone" placeholder="Телефон" required>
+          <select name="service">
+            <option value="">Тип перевозки</option>
+            <option>Квартирный переезд</option>
+            <option>Офисный переезд</option>
+            <option>Стройматериалы</option>
+            <option>Негабаритный груз</option>
+            <option>Междугородняя перевозка</option>
+          </select>
+          <button type="submit" class="btn btn--primary btn--block">Получить расчёт</button>
+          <p class="form__note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+          <p class="form__success" id="formSuccess">Спасибо! Мы свяжемся с вами в ближайшее время.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section class="section" id="services">
+    <div class="container">
+      <span class="section__kicker">Услуги</span>
+      <h2 class="section__title">Что мы перевозим</h2>
+      <p class="section__sub">От одного шкафа до целого склада — подберём транспорт под задачу.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card__icon">🏠</div>
+          <h3>Квартирные переезды</h3>
+          <p>Аккуратно упакуем, погрузим и довезём вещи. Грузчики по запросу.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🏢</div>
+          <h3>Офисные переезды</h3>
+          <p>Перевезём технику и мебель с минимальным простоем бизнеса.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🧱</div>
+          <h3>Стройматериалы</h3>
+          <p>Кирпич, плитка, металлопрокат — доставим на объект в срок.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">📦</div>
+          <h3>Негабаритные грузы</h3>
+          <p>Перевозка крупногабарита с оформлением всех разрешений.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🛣️</div>
+          <h3>Междугородние перевозки</h3>
+          <p>Доставка по России и СНГ. Отслеживание груза на всём пути.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">❄️</div>
+          <h3>Температурный режим</h3>
+          <p>Рефрижераторы для продуктов и грузов, требующих холода.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Почему мы -->
+  <section class="section section--alt" id="why">
+    <div class="container">
+      <span class="section__kicker">Почему мы</span>
+      <h2 class="section__title">Работаем так, как хотели бы для себя</h2>
+      <div class="features">
+        <div class="feature"><div class="feature__num">01</div><div><h3>Свои машины</h3><p>Собственный автопарк — не зависим от субподрядчиков.</p></div></div>
+        <div class="feature"><div class="feature__num">02</div><div><h3>Полная ответственность</h3><p>Страхуем груз. Компенсируем ущерб по договору.</p></div></div>
+        <div class="feature"><div class="feature__num">03</div><div><h3>Прозрачная цена</h3><p>Фиксируем стоимость в договоре — без скрытых доплат.</p></div></div>
+        <div class="feature"><div class="feature__num">04</div><div><h3>Опытные водители</h3><p>Стаж от 5 лет, знание маршрутов по России и за рулём.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Как работаем -->
+  <section class="section" id="how">
+    <div class="container">
+      <span class="section__kicker">Как работаем</span>
+      <h2 class="section__title">Простые шаги до доставки</h2>
+      <div class="steps">
+        <div class="step"><span class="step__n">1</span><h3>Заявка</h3><p>Звоните или оставляете заявку — уточняем детали.</p></div>
+        <div class="step"><span class="step__n">2</span><h3>Расчёт</h3><p>Называем точную стоимость и сроки в течение 15 минут.</p></div>
+        <div class="step"><span class="step__n">3</span><h3>Погрузка</h3><p>Приезжаем в удобное время, аккуратно грузим.</p></div>
+        <div class="step"><span class="step__n">4</span><h3>Доставка</h3><p>Довезём до места и разгружаем под подпись.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Контакты -->
+  <section class="cta" id="contact">
+    <div class="container cta__inner">
+      <div class="cta__text">
+        <h2>Готовы обсудить ваш груз</h2>
+        <p>Оставьте заявку или позвоните — ответим на все вопросы и рассчитаем стоимость.</p>
+        <div class="cta__contacts">
+          <a href="tel:+78005553535" class="cta__phone">8 (800) 555-35-35</a>
+          <span class="cta__hint">Ежедневно, с 8:00 до 22:00</span>
+        </div>
+      </div>
+      <form class="form form--dark" id="leadForm2" novalidate>
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="tel" name="phone" placeholder="Телефон" required>
+        <input type="text" name="comment" placeholder="Груз и маршрут (необязательно)">
+        <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+        <p class="form__note">Отвечаем с 8:00 до 22:00</p>
+        <p class="form__success" id="formSuccess2">Спасибо! Мы свяжемся с вами в ближайшее время.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="#top" class="logo">
+          <span class="logo__mark">Г</span>
+          <span class="logo__text">Груз<strong>Лайн</strong></span>
+        </a>
+        <p class="footer__small">Грузоперевозки по России и СНГ с 2014 года.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Услуги</h4>
+        <a href="#services">Квартирные переезды</a>
+        <a href="#services">Офисные переезды</a>
+        <a href="#services">Негабаритные грузы</a>
+      </div>
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <a href="tel:+78005553535">8 (800) 555-35-35</a>
+        <a href="mailto:info@gruzline.ru">info@gruzline.ru</a>
+        <span class="footer__small">г. Москва, ул. Примерная, д. 1</span>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2026 ГрузЛайн. Все права защищены.</span>
+        <span>Демо-сайт. Контент — пример для замены.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
