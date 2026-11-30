@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BREW & CO — кофейня в Москве</title>
+<meta name="description" content="Спешелти-кофейня BREW & CO. Свежая обжарка, авторские напитки, выпечка. Заходите за своим кофе.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a href="#top" class="logo">BREW<span>&</span>CO</a>
+    <nav class="nav" id="nav">
+      <a href="#menu">Меню</a>
+      <a href="#about">О нас</a>
+      <a href="#visit">Где мы</a>
+    </nav>
+    <a href="#visit" class="btn btn--pill">Заказать</a>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__bg"><img src="img/hero.jpg" alt=""></div>
+  <div class="hero__overlay"></div>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <span class="pill-badge">☕ Спешелти-кофейня · с 2017</span>
+      <h1>Кофе,<br>который <em>хочется</em><br>пить медленно</h1>
+      <p class="hero__lead">Свежая обжарка каждую неделю, авторские напитки и домашняя выпечка. Место, куда хочется возвращаться.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary btn--lg">Смотреть меню</a>
+        <a href="#visit" class="btn btn--outline btn--lg">Найти нас</a>
+      </div>
+      <div class="hero__row">
+        <div class="hero__avatars">
+          <span>А</span><span>М</span><span>К</span><span>+</span>
+        </div>
+        <div class="hero__rev"><strong>4.9 ★</strong><span>1 200+ отзывов</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero__scroll">Листайте вниз ↓</div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee__track">
+    <span>СВЕЖАЯ ОБЖАРКА</span><span>●</span><span>РУЧНАЯ ВАРКА</span><span>●</span><span>СВОЯ ВЫПЕЧКА</span><span>●</span><span>СПЕШЕЛТИ</span><span>●</span>
+    <span>СВЕЖАЯ ОБЖАРКА</span><span>●</span><span>РУЧНАЯ ВАРКА</span><span>●</span><span>СВОЯ ВЫПЕЧКА</span><span>●</span><span>СПЕШЕЛТИ</span><span>●</span>
+  </div>
+</div>
+
+<!-- MENU / BENTO -->
+<section class="section" id="menu">
+  <div class="container">
+    <div class="section__head">
+      <span class="kicker">Меню</span>
+      <h2 class="title">Хиты, которые заказывают снова</h2>
+    </div>
+    <div class="bento">
+      <article class="bento__item bento__item--big">
+        <img src="img/latte.jpg" alt="Латте">
+        <div class="bento__body">
+          <span class="bento__tag">Самый популярный</span>
+          <h3>Латте классический</h3>
+          <p>Нежное молоко, плотный эспрессо, рисунок на пенке</p>
+          <div class="bento__foot"><span class="price">290 ₽</span><a href="#visit" class="mini-btn">В корзину →</a></div>
+        </div>
+      </article>
+      <article class="bento__item">
+        <img src="img/croissant.jpg" alt="Круассан">
+        <div class="bento__body">
+          <span class="bento__tag">К завтраку</span>
+          <h3>Круассан с маслом</h3>
+          <p>Хрустящий, слоёный, свежий каждое утро</p>
+          <div class="bento__foot"><span class="price">180 ₽</span><a href="#visit" class="mini-btn">В корзину →</a></div>
+        </div>
+      </article>
+      <article class="bento__item bento__item--alt">
+        <span class="bento__emoji">🧊</span>
+        <h3>Айс-латте</h3>
+        <p>Ледяной, освежающий — идеален летом</p>
+        <div class="bento__foot"><span class="price">310 ₽</span><a href="#visit" class="mini-btn">В корзину →</a></div>
+      </article>
+      <article class="bento__item bento__item--accent">
+        <span class="bento__emoji">🍫</span>
+        <h3>Раф с шоколадом</h3>
+        <p>Сливки, эспрессо и тёмный шоколад</p>
+        <div class="bento__foot"><span class="price">330 ₽</span><a href="#visit" class="mini-btn">В корзину →</a></div>
+      </article>
+      <article class="bento__item bento__item--wide">
+        <div class="bento__promo">
+          <span class="bento__tag">-20%</span>
+          <h3>Кофе на вынос дешевле</h3>
+          <p>Со своей кружкой — скидка 20% на любой напиток</p>
+          <a href="#visit" class="mini-btn">Подробнее →</a>
+        </div>
+        <div class="bento__emoji bento__emoji--lg">☕</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section section--dark" id="about">
+  <div class="container about">
+    <div class="about__text">
+      <span class="kicker kicker--light">О нас</span>
+      <h2 class="title title--light">Мы обжариваем сами<br>— и это чувствуется</h2>
+      <p class="about__lead">Берём зерно у небольших ферм, обжариваем небольшими партиями каждую неделю. Поэтому наш кофе всегда свежий, ароматный и с характером.</p>
+      <div class="stats">
+        <div><strong>7</strong><span>лет радуем гостей</span></div>
+        <div><strong>15</strong><span>видов напитков</span></div>
+        <div><strong>2 т</strong><span>кофе в год</span></div>
+      </div>
+    </div>
+    <div class="about__cards">
+      <div class="about-card"><span>🌱</span><h4>Прямые поставки</h4><p>Работаем с фермами напрямую</p></div>
+      <div class="about-card"><span>🔥</span><h4>Своя обжарка</h4><p>Свежая партия каждую неделю</p></div>
+      <div class="about-card"><span>👨‍🍳</span><h4>Опытные баристa</h4><p>Чемпионы города 2023</p></div>
+      <div class="about-card"><span>🥐</span><h4>Своя выпечка</h4><p>Печём сами каждое утро</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="section" id="visit">
+  <div class="container cta">
+    <div class="cta__text">
+      <span class="kicker">Где мы</span>
+      <h2 class="title">Заходите на кофе</h2>
+      <p class="cta__addr">Москва, ул. Покровка, 17</p>
+      <p class="cta__hours">Ежедневно с 8:00 до 22:00</p>
+      <a href="tel:+74951234567" class="cta__phone">+7 (495) 123-45-67</a>
+    </div>
+    <form class="form" id="f1" novalidate>
+      <h3>Заказать к визиту</h3>
+      <input type="text" name="name" placeholder="Имя" required>
+      <input type="tel" name="phone" placeholder="Телефон" required>
+      <input type="text" name="order" placeholder="Что заказать?">
+      <button class="btn btn--primary btn--block" type="submit">Отправить заказ</button>
+      <p class="form__success" id="s1">Принято! Перезвоним и подтвердим заказ.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#top" class="logo">BREW<span>&</span>CO</a>
+      <p>Спешелти-кофейня. Кофе, который хочется пить медленно.</p>
+    </div>
+    <div><h4>Навигация</h4><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#visit">Контакты</a></div>
+    <div><h4>Контакты</h4><a href="tel:+74951234567">+7 (495) 123-45-67</a><a href="mailto:hi@brewandco.ru">hi@brewandco.ru</a></div>
+  </div>
+  <div class="footer__bottom"><div class="container"><span>© 2026 BREW & CO</span><span>Демо-сайт для портфолио</span></div></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
